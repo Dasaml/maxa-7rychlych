@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+	<meta name="description" content="Loterie 7 Rychlých od Maxy o 10 MEGA. Hrajte na pobočce i online.">
+	<meta property="og:title" content="7 Rychlých – Loterie Maxa">
+	<meta property="og:description" content="Loterie 7 Rychlých od Maxy o 10 MEGA. Hrajte na pobočce i online.">
+	<meta property="og:image" content="./img/og-image.jpg">
+	<meta property="og:url" content="#">
+	<meta property="og:type" content="website">
+	<link rel="preload" href="fonts/Maxa-Grotesk-Regular.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="fonts/Maxa-Grotesk-Bold.woff2" as="font" type="font/woff2" crossorigin>
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+	<link rel="icon" href="./img/favicon.ico">
+	<link rel="stylesheet" href="css/style.css">
+	<title>7 Rychlých – Loterie Maxa</title>
+</head>
+<body class="maxa-7rychlych">
+	<!-- HLAVIČKA -->
+	<header class="maxa-site-header">
+		<div class="container">
+			<div class="maxa-header-inner">
+				<!-- Logo -->
+				<a href="https://www.maxa.cz/" target="_blank" rel="noopener">
+					<img src="./img/logo-maxa-white.webp" width="150" height="34" alt="Logo Maxa">
+				</a>
+				<!-- Hamburger tlačítko pro mobil -->
+				<button class="maxa-hamburger-btn" aria-label="Otevřít menu">
+					<span class="icon-hamburger">
+						<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 256 256">
+							<rect width="256" height="256" fill="none"/>
+							<line x1="40" y1="128" x2="216" y2="128" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/>
+							<line x1="40" y1="64" x2="216" y2="64" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/>
+							<line x1="40" y1="192" x2="216" y2="192" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/>
+						</svg>
+					</span>
+					<span class="icon-close">
+						<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 256 256">
+							<rect width="256" height="256" fill="none"/>
+							<line x1="200" y1="56" x2="56" y2="200" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/>
+							<line x1="200" y1="200" x2="56" y2="56" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/>
+						</svg>
+					</span>
+				</button>
+				<!-- Navigace -->
+				<nav class="maxa-nav-wrap" aria-label="Hlavní navigace">
+					<ul class="maxa-nav-list">
+						<li class="maxa-nav-item">
+							<a href="#" class="maxa-nav-link is-active" target="_blank" rel="noopener">Na pobočce</a>
+						</li>
+						<li class="maxa-nav-item">
+							<a href="#" class="maxa-nav-link" target="_blank" rel="noopener">Online</a>
+						</li>
+						<li class="maxa-nav-item">
+							<a href="#" class="maxa-nav-link nav-only-pobocka" target="_blank" rel="noopener">Los</a>
+						</li>
+						<li class="maxa-nav-item">
+							<a href="#" class="maxa-nav-link nav-only-online" target="_blank" rel="noopener">Online los</a>
+						</li>
+						<li class="maxa-nav-item">
+							<a href="#" class="maxa-nav-link" target="_blank" rel="noopener">Registrace</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</header>
+
+	<main class="site-main">
+		<!-- SEKCE: HERO BANNER -->
+		<div class="sea-backdrop">
+			<section class="hero-7rychlych" data-mode="pobocka">
+				<div class="hero-inner container">
+					<div class="hero-header">
+						<div class="hero-switcher" role="group" aria-label="Výběr režimu hry">
+							<button type="button" class="hero-btn btn-pobocka" data-mode-btn="pobocka" aria-pressed="false">
+								<span class="btn-top">Chci hrát</span>
+								<span class="btn-main">Na pobočce</span>
+							</button>
+							<button type="button" class="hero-btn btn-online is-active" data-mode-btn="online" aria-pressed="true">
+								<span class="btn-top">Chci hrát</span>
+								<span class="btn-main">Online</span>
+							</button>
+						</div>
+
+						<img src="img/logo-7-rychlych.png" alt="7 rychlých" class="hero-logo">
+					</div>
+
+					<div class="hero-copy">
+						<h1 class="hero-title only-pobocka">Každých 5&nbsp;minut o&nbsp;10&nbsp;MEGA</h1>
+						<h1 class="hero-title only-online">Každých 30&nbsp;vteřin o&nbsp;10&nbsp;MEGA</h1>
+
+						<p class="hero-desc only-pobocka">
+							7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 5&nbsp;minut. Pro nově registrované na&nbsp;pobočkách je možné využít i&nbsp;zjednodušené registrace, kde získáte obratový bonus 50&nbsp;Kč a&nbsp;za&nbsp;email dostanete dalších 50&nbsp;Kč na&nbsp;sázky zdarma.
+						</p>
+						<p class="hero-desc only-online">
+							7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 30&nbsp;vteřin. Pořádně to rozvlníte s&nbsp;bonusem 350&nbsp;Kč pro&nbsp;nové hráče.
+						</p>
+					</div>
+
+					<div>
+						<img src="img/chobotnice.png" alt="" aria-hidden="true" class="hero-octopus">
+					</div>
+				</div>
+			</section>
+
+			<!-- SEKCE: JAK HRÁT (BUBLINY 1–4) -->
+			<section class="steps-section">
+				<div class="steps-inner container">
+					<!-- Bublina 1 + Výherní tabulka -->
+					<div class="steps-row row-1">
+						<div class="bubble-pair">
+							<article class="bubble-card bubble-1">
+								<span class="bubble-num">1.</span>
+								<h2 class="bubble-title" data-text-pobocka="Čísla" data-text-online="Poskládejte tým">Čísla</h2>
+								<p class="bubble-text">
+									V základní hře vybíráte 7&nbsp;čísel ze&nbsp;30. Výše výhry závisí na zvoleném vkladu, který se&nbsp;násobí podle výherní tabulky. Ke&nbsp;hře je nutné vybrat 7&nbsp;čísel a&nbsp;podle toho kolik jich trefíte,
+								</p>
+								<p class="bubble-highlight">tolikrát vám Váš vklad vrátíme.</p>
+								<a href="#hra-1" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
+							</article>
+
+							<aside class="bubble-card bubble-table" aria-label="Výherní tabulka">
+								<h3 class="table-title">Výherní tabulka</h3>
+								<table class="prize-table">
+									<thead>
+										<tr>
+											<th>Uhodněte</th>
+											<th>Vyhrajte</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>7 z 30</td>
+											<td>20&nbsp;000 x vklad</td>
+										</tr>
+										<tr>
+											<td>6 z 30</td>
+											<td>500 x vklad</td>
+										</tr>
+										<tr>
+											<td>5 z 30</td>
+											<td>15 x vklad</td>
+										</tr>
+										<tr>
+											<td>4 z 30</td>
+											<td>3 x vklad</td>
+										</tr>
+										<tr>
+											<td>3 z 30</td>
+											<td>1,5&nbsp;x vklad</td>
+										</tr>
+										<tr>
+											<td>2 z 30</td>
+											<td>0,5&nbsp;x vklad</td>
+										</tr>
+										<tr>
+											<td>1 z 30</td>
+											<td>0 x vklad</td>
+										</tr>
+										<tr>
+											<td>0 z 30</td>
+											<td>1 x vklad</td>
+										</tr>
+									</tbody>
+								</table>
+							</aside>
+						</div>
+
+						<img src="./img/hviezdicky-fix.png" alt="" aria-hidden="true" class="deco-img deco-stars">
+					</div>
+
+					<!-- Želva + Bublina 2 -->
+					<div class="steps-row row-2">
+						<img src="./img/zelena-zelva.png" alt="" aria-hidden="true" class="deco-img deco-turtle">
+
+						<div class="bubble-col-right">
+							<article class="bubble-card bubble-2">
+								<span class="bubble-num">2.</span>
+								<h2 class="bubble-title" data-text-pobocka="Sudé/liché" data-text-online="Teambuidling">Sudé/liché</h2>
+								<p class="bubble-text">
+									Máte raději sudé nebo liché číslo? To je oč tu běží. Stačí prostě jen vybrat, jedno nebo druhé, mušli nebo rybu, prostě sudé nebo liché, kolik vložíte je na vás.
+								</p>
+								<p class="bubble-highlight">S jistotou vám <br>vklad 1,5&nbsp;x vynásobíme.</p>
+								<a href="#hra-2" class="btn-yellow bubble-cta only-online">Hrát</a>
+							</article>
+
+							<a href="#sledovat-hru" class="btn-yellow only-pobocka" target="_blank" rel="noopener">Sledovat hru na mobilu</a>
+						</div>
+					</div>
+
+					<!-- Bublina 3 -->
+					<div class="steps-row row-3">
+						<article class="bubble-card bubble-3">
+							<span class="bubble-num">3.</span>
+							<h2 class="bubble-title" data-text-pobocka="Barva" data-text-online="Vyhoďte flákače">Barva</h2>
+							<p class="bubble-text">
+								Vybarvěte si výhru tou správnou barvou. Červenou, zelenou nebo žlutou, podaří se&nbsp;vám vybrat tu pravou?
+							</p>
+							<p class="bubble-highlight">Vklad na barvu vám v případě výhry <br> vynásobíme 2&nbsp;x.</p>
+							<a href="#hra-3" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
+						</article>
+					</div>
+
+					<!-- Ryba + Bublina 4 -->
+					<div class="steps-row row-4">
+						<img src="./img/zelena-ryba.png" alt="" aria-hidden="true" class="deco-img deco-fish">
+
+						<article class="bubble-card bubble-4">
+							<span class="bubble-num">4.</span>
+							<h2 class="bubble-title" data-text-pobocka="1 ze 4" data-text-online="Zaměstnanec měsíce">1 ze 4</h2>
+							<p class="bubble-text">
+								První, druhá, třetí, čtvrtá. Vyberte jedno číslo a&nbsp;jste ve&nbsp;hře,
+							</p>
+							<p class="bubble-highlight">vklad v&nbsp;této hře <br> násobíme v&nbsp;případě výhry 2,5&nbsp;x.</p>
+							<a href="#hra-4" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
+						</article>
+					</div>
+				</div>
+			</section>
+		</div>
+
+		<!-- SEKCE: MOŘE POKLADŮ -->
+		<section class="treasure-section">
+			<div class="treasure-inner container">
+				<div class="treasure-ticket-wrap">
+					<img src="./img/papirovy-los-more-pokladu.png" alt="Los Moře pokladů" class="treasure-ticket only-pobocka">
+					<img src="./img/mobile-online-los-more-pokladu.png" alt="Online los Moře pokladů v mobilu" class="treasure-ticket treasure-phone only-online">
+				</div>
+
+				<div class="treasure-copy">
+					<h2 class="treasure-title">Moře pokladů</h2>
+
+					<p class="treasure-text only-pobocka">
+						Setřete si i&nbsp;los moře pokladů, který je kdostání na našich prodejeních místech.
+					</p>
+					<p class="treasure-highlight only-pobocka">
+						Za padesátikorunu si na mořském dně přijdete až na 2&nbsp;000&nbsp;000&nbsp;Kč!
+					</p>
+
+					<p class="treasure-text only-online">
+						Setřete si i&nbsp;los moře pokladů online.
+					</p>
+					<p class="treasure-highlight only-online">
+						Za desetikačku si na mořském dně přijdete až na 50&nbsp;000&nbsp;Kč!
+					</p>
+
+					<a href="#chci-los" class="btn-yellow treasure-cta only-online" target="_blank" rel="noopener">Chci los</a>
+				</div>
+			</div>
+
+			<img src="./img/truhlice-se-zlatem-fix.png" alt="" aria-hidden="true" class="treasure-coins">
+		</section>
+
+		<!-- SEKCE: ZAHRAJTE SI NA POBOČKÁCH -->
+		<section class="partners-section only-pobocka">
+			<div class="partners-inner container">
+				<h2 class="partners-title">Zahrajte si na&nbsp;pobočkách</h2>
+
+				<ul class="partners-list">
+					<li class="partners-item">
+						<a href="https://www.maxa.cz/" target="_blank" rel="noopener" class="partner-link" aria-label="Maxa">
+							<img src="./img/logo-maxa.webp" alt="Maxa" class="partner-logo">
+						</a>
+					</li>
+					<li class="partners-item">
+						<a href="https://www.tipsport.cz/" target="_blank" rel="noopener" class="partner-link" aria-label="Tipsport">
+							<img src="./img/logo-tipsport.webp" alt="Tipsport" class="partner-logo">
+						</a>
+					</li>
+					<li class="partners-item">
+						<a href="https://www.chance.cz/" target="_blank" rel="noopener" class="partner-link" aria-label="Chance">
+							<img src="./img/logo-chance.webp" alt="Chance" class="partner-logo">
+						</a>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- SEKCE: VIDEA -->
+		<section class="videos-section">
+			<div class="videos-inner container">
+				<div class="videos-grid">
+					<div class="video-box">
+						<iframe
+							src="https://www.youtube.com/embed/VIDEO_ID_1"
+							title="Video 1 – 7 rychlých"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+							allowfullscreen
+							loading="lazy">
+						</iframe>
+					</div>
+
+					<div class="video-box">
+						<iframe
+							src="https://www.youtube.com/embed/VIDEO_ID_2"
+							title="Video 2 – 7 rychlých"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+							allowfullscreen
+							loading="lazy">
+						</iframe>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+	<!-- KONEC: HLAVNI OBSAH (MAIN) -->
+
+	<!-- ZACATEK: PATICKA (FOOTER) -->
+	<footer class="site-footer">
+		<div class="text-image-inner">
+			<div class="footer-warning">
+				<img class="warning-img" src="./img/veta-18.webp" width="34" height="30" alt="Varování" loading="lazy">
+				<p>Ministerstvo financí varuje:&nbsp;&nbsp;Účastí na&nbsp;hazardní hře může vzniknout závislost!</p>
+			</div>
+		</div>
+		<a href="https://www.maxa.cz/" target="_blank" rel="noopener">
+			<img class="footer-logo" src="./img/logo-maxa.webp" width="150" height="51" alt="Logo Maxa" loading="lazy">
+		</a>
+		<p class="copyright">Copyright © 2013 - 2026 Loterie Maxa s.r.o. <br>Všechna práva vyhrazena</p>
+		<p class="copyright">Loterie Maxa s.r.o., se&nbsp;sídlem Beroun, Politických vězňů&nbsp;156, PSČ 266 01, zapsaná v&nbsp;obchodním rejstříku vedeném Městským soudem v&nbsp;Praze, oddíl&nbsp;C, vložka&nbsp;101844, IČ: 271 72 813.</p>
+
+		<a href="#" id="open_preferences_center" class="bingo-preferences-center">Nastavení soukromí</a>
+	</footer>
+
+	<script src="js/index.js" defer></script>
+</body>
+</html>
