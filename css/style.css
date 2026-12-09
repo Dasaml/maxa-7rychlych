@@ -12,6 +12,25 @@
 	font-style: normal;
 	font-display: swap;
 }
+
+@keyframes fishSway {
+  0%, 100% {
+    transform: translateX(-4px) rotate(-2.5deg);
+  }
+  50% {
+    transform: translateX(4px) rotate(2.5deg);
+  }
+}
+
+@keyframes turtleBob {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
 html {
 	scroll-behavior: smooth;
 	overflow-x: hidden;
@@ -355,9 +374,9 @@ body.maxa-7rychlych {
 }
 .maxa-7rychlych .sea-backdrop {
 	position: relative;
-	background-color: #5246cf;
+	background-color: #6000BF;
 	background-image:
-	url(../img/podklad-more.png),
+	url(../img/podklad-more.webp),
 	linear-gradient(
 		180deg,
 		#5d38c7 0%,
@@ -454,7 +473,7 @@ body.maxa-7rychlych {
 	border-radius: 50%;
 	background-color: #ffffff;
 	color: #6000BF;
-	font-size: 1rem;
+	font-size: 1.1rem;
 	font-weight: 700;
 	line-height: 1;
 }
@@ -535,6 +554,7 @@ body.maxa-7rychlych {
 	align-items: center;
 	justify-content: center;
 	padding: 10px 26px;
+	margin: 0;
 	border-radius: 999px;
 	background-color: #FFB233;
 	color: #500cba;
@@ -542,7 +562,7 @@ body.maxa-7rychlych {
 	font-weight: 700;
 	text-transform: uppercase;
 	text-decoration: none;
-	box-shadow: 0px 10px 15px 0px rgba(57,55,61,1);
+	box-shadow: 0 7px 12px -1px rgba(57, 55, 61, 0.59);
 	transition: transform 0.15s ease, box-shadow 0.15s ease;
 	z-index: 55;
 }
@@ -869,6 +889,25 @@ body.maxa-7rychlych {
 			inset 0 0 24px 8px rgba(255, 255, 255, 2.05),
 			0 0 28px 6px rgba(255, 255, 255, 0.35);
 	}
+	.maxa-7rychlych .btn-yellow {
+		margin: -20px 0 0;
+	}
+	.maxa-7rychlych .steps-row {
+		flex-direction: row;
+	}
+	.maxa-7rychlych .deco-img {
+		display: block;
+	}
+	.maxa-7rychlych .deco-turtle {
+		transform-origin: 50% 60%;
+		animation: turtleBob 4.6s ease-in-out infinite;
+		will-change: transform;
+	}
+	.maxa-7rychlych .deco-fish {
+		transform-origin: 70% 85%;
+		animation: fishSway 4.2s ease-in-out infinite;
+		will-change: transform;
+	}
 }
 
 @media (min-width: 992px) {
@@ -969,10 +1008,6 @@ body.maxa-7rychlych {
 	.maxa-7rychlych .bubble-title {
 		margin: 0 0 10px;
 	}
-
-	.maxa-7rychlych .deco-img {
-		display: block;
-	}
 	.maxa-7rychlych .bubble-card {
 		display: flex;
 		flex-direction: column;
@@ -1017,7 +1052,7 @@ body.maxa-7rychlych {
 	}
 
 	.maxa-7rychlych .deco-turtle {
-		max-width: 155px;
+		max-width: 150px;
 		margin-right: 0;
 		margin-top: -10px;
 	}
@@ -1164,20 +1199,11 @@ body.maxa-7rychlych {
 	}
 	.maxa-7rychlych .sea-backdrop {
 		position: relative;
-		background-color: #5d64d4;
-		background-image:
-		url("../img/podklad-more.png"),
-		linear-gradient(
-		180deg,
-		#5d38c7 0%,
-		#5246cf 22%,
-		#5886df 46%,
-		#58b8e8 74%,
-		#8cebf7 100%
-		);
-		background-repeat: no-repeat, no-repeat;
-		background-position: center top, center top;
-		background-size: 100% auto, 100% 100%;
+		background-color: #6000BF;
+		background-image: url("../img/podklad-more.webp");
+		background-repeat: no-repeat;
+		background-position: center top;
+		background-size: 100% auto;
 		overflow-x: clip;
 	}
 }
@@ -1224,4 +1250,11 @@ body.maxa-7rychlych {
 		right: 0;
 		width: 900px;
 	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maxa-7rychlych .deco-fish,
+  .maxa-7rychlych .deco-turtle {
+    animation: none;
+  }
 }
