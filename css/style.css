@@ -653,7 +653,7 @@ body.maxa-7rychlych {
 	position: relative;
 	background-color: #6000BF;
 	color: #ffffff;
-	padding: 50px 0 125px;
+	padding: 50px 0 30px;
 	overflow: hidden;
 }
 
@@ -663,7 +663,7 @@ body.maxa-7rychlych {
 	display: flex;
 	flex-direction: column-reverse;
 	align-items: center;
-	gap: 24px;
+	gap: 40px;
 }
 
 .maxa-7rychlych .treasure-ticket-wrap {
