@@ -23,12 +23,12 @@
 }
 
 @keyframes turtleBob {
-  0%, 100% {
-    transform: translateY(0) rotate(0deg);
-  }
-  50% {
-    transform: translateY(-7px) rotate(1.5deg);
-  }
+	0%, 100% {
+		translate: 0 0;
+	}
+	50% {
+		translate: 0 -8px;
+	}
 }
 
 html {
@@ -899,9 +899,11 @@ body.maxa-7rychlych {
 		display: block;
 	}
 	.maxa-7rychlych .deco-turtle {
-		transform-origin: 50% 60%;
-		animation: turtleBob 4.6s ease-in-out infinite;
-		will-change: transform;
+		isplay: inline-block;
+	scale: -1 1;
+	transform-origin: 50% 60%;
+	animation: turtleBob 4.6s ease-in-out infinite;
+	will-change: transform;
 	}
 	.maxa-7rychlych .deco-fish {
 		transform-origin: 70% 85%;
@@ -1055,6 +1057,7 @@ body.maxa-7rychlych {
 		max-width: 150px;
 		margin-right: 0;
 		margin-top: -10px;
+		scale: 1 1;
 	}
 
 	.maxa-7rychlych .bubble-col-right {
