@@ -379,7 +379,7 @@ body.maxa-7rychlych {
 }
 .maxa-7rychlych .bubble-card .bubble-cta.only-online {
 	display: none;
-	margin: 20px 0;
+	margin: 20px 0 5px;
 	padding: 6px 24px;
 	font-size: 1rem;
 }
@@ -428,7 +428,7 @@ body.maxa-7rychlych {
 	z-index: 1;
 	width: auto;
 	max-width: 360px;
-	padding: 10px;
+	padding: 20px 10px 25px;
 	border-radius: 36px;
 	text-align: center;
 	border: none;
