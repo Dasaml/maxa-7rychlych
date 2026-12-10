@@ -73,34 +73,36 @@
 		<div class="sea-backdrop">
 			<section class="hero-7rychlych" data-mode="pobocka">
 				<div class="hero-inner container">
-					<div class="hero-header">
-						<div class="hero-switcher" role="group" aria-label="Výběr režimu hry">
-							<button type="button" class="hero-btn btn-pobocka" data-mode-btn="pobocka" aria-pressed="false">
-								<span class="btn-top">Chci hrát</span>
-								<span class="btn-main">Na pobočce</span>
-							</button>
-							<button type="button" class="hero-btn btn-online is-active" data-mode-btn="online" aria-pressed="true">
-								<span class="btn-top">Chci hrát</span>
-								<span class="btn-main">Online</span>
-							</button>
+					<div class="hero-main">
+						<div class="hero-header">
+							<div class="hero-switcher" role="group" aria-label="Výběr režimu hry">
+								<button type="button" class="hero-btn btn-pobocka" data-mode-btn="pobocka" aria-pressed="false">
+									<span class="btn-top">Chci hrát</span>
+									<span class="btn-main">Na pobočce</span>
+								</button>
+								<button type="button" class="hero-btn btn-online is-active" data-mode-btn="online" aria-pressed="true">
+									<span class="btn-top">Chci hrát</span>
+									<span class="btn-main">Online</span>
+								</button>
+							</div>
+
+							<img src="img/logo-7-rychlych.webp" class="hero-logo" alt="7 rychlých" width="1000" height="418">
 						</div>
 
-						<img src="img/logo-7-rychlych.webp" class="hero-logo" alt="7 rychlých" width="1000" height="418">
+						<div class="hero-copy">
+							<h1 class="hero-title only-pobocka">Každých 5&nbsp;minut o&nbsp;10&nbsp;MEGA</h1>
+							<h1 class="hero-title only-online">Každých 30&nbsp;vteřin o&nbsp;10&nbsp;MEGA</h1>
+
+							<p class="hero-desc only-pobocka">
+								7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 5&nbsp;minut. Pro nově registrované na&nbsp;pobočkách je možné využít i&nbsp;zjednodušené registrace, kde získáte obratový bonus 50&nbsp;Kč a&nbsp;za&nbsp;email dostanete dalších 50&nbsp;Kč na&nbsp;sázky zdarma.
+							</p>
+							<p class="hero-desc only-online">
+								7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 30&nbsp;vteřin. Pořádně to rozvlníte s&nbsp;bonusem 350&nbsp;Kč pro&nbsp;nové hráče.
+							</p>
+						</div>
 					</div>
 
-					<div class="hero-copy">
-						<h1 class="hero-title only-pobocka">Každých 5&nbsp;minut o&nbsp;10&nbsp;MEGA</h1>
-						<h1 class="hero-title only-online">Každých 30&nbsp;vteřin o&nbsp;10&nbsp;MEGA</h1>
-
-						<p class="hero-desc only-pobocka">
-							7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 5&nbsp;minut. Pro nově registrované na&nbsp;pobočkách je možné využít i&nbsp;zjednodušené registrace, kde získáte obratový bonus 50&nbsp;Kč a&nbsp;za&nbsp;email dostanete dalších 50&nbsp;Kč na&nbsp;sázky zdarma.
-						</p>
-						<p class="hero-desc only-online">
-							7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 30&nbsp;vteřin. Pořádně to rozvlníte s&nbsp;bonusem 350&nbsp;Kč pro&nbsp;nové hráče.
-						</p>
-					</div>
-
-					<img src="img/chobotnice.webp" aria-hidden="true" class="hero-octopus" alt="" width="1150" height="1670">
+					<img src="img/chobotnice.webp" aria-hidden="true" class="deco-img hero-octopus" alt="" width="1150" height="1670">
 				</div>
 			</section>
 
@@ -110,74 +112,78 @@
 					<!-- Bublina 1 + Výherní tabulka -->
 					<div class="steps-row row-1">
 						<div class="bubble-pair">
-							<article class="bubble-card bubble-1">
-								<span class="bubble-num">1.</span>
-								<h2 class="bubble-title" data-text-pobocka="Čísla" data-text-online="Poskládejte tým">Čísla</h2>
-								<p class="bubble-text">
-									V základní hře vybíráte 7&nbsp;čísel ze&nbsp;30. Výše výhry závisí na zvoleném vkladu, který se&nbsp;násobí podle výherní tabulky. Ke&nbsp;hře je nutné vybrat 7&nbsp;čísel a&nbsp;podle toho kolik jich trefíte,
-								</p>
-								<p class="bubble-highlight">tolikrát vám Váš vklad vrátíme.</p>
-								<a href="#hra-1" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
-							</article>
+							<div class="circle-wrap">
+								<article class="bubble-card bubble-1">
+									<span class="bubble-num">1.</span>
+									<h2 class="bubble-title" data-text-pobocka="Čísla" data-text-online="Poskládejte tým">Čísla</h2>
+									<p class="bubble-text">
+										V základní hře vybíráte 7&nbsp;čísel ze&nbsp;30. Výše výhry závisí na zvoleném vkladu, který se&nbsp;násobí podle výherní tabulky. Ke&nbsp;hře je nutné vybrat 7&nbsp;čísel a&nbsp;podle toho kolik jich trefíte,
+									</p>
+									<p class="bubble-highlight">tolikrát vám Váš vklad vrátíme.</p>
+									<a href="#hra-1" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
+								</article>
 
-							<aside class="bubble-card bubble-table" aria-label="Výherní tabulka">
-								<h3 class="table-title">Výherní tabulka</h3>
-								<table class="prize-table">
-									<thead>
-										<tr>
-											<th>Uhodněte</th>
-											<th>Vyhrajte</th>
-										</tr>
-									</thead>
-									<tbody>
-										<tr>
-											<td>7 z 30</td>
-											<td>20&nbsp;000 x vklad</td>
-										</tr>
-										<tr>
-											<td>6 z 30</td>
-											<td>500 x vklad</td>
-										</tr>
-										<tr>
-											<td>5 z 30</td>
-											<td>15 x vklad</td>
-										</tr>
-										<tr>
-											<td>4 z 30</td>
-											<td>3 x vklad</td>
-										</tr>
-										<tr>
-											<td>3 z 30</td>
-											<td>1,5&nbsp;x vklad</td>
-										</tr>
-										<tr>
-											<td>2 z 30</td>
-											<td>0,5&nbsp;x vklad</td>
-										</tr>
-										<tr>
-											<td>1 z 30</td>
-											<td>0 x vklad</td>
-										</tr>
-										<tr>
-											<td>0 z 30</td>
-											<td>1 x vklad</td>
-										</tr>
-									</tbody>
-								</table>
-							</aside>
+								<span class="turtle-flip">
+									<img src="./img/zelena-zelva.webp" alt="" aria-hidden="true" class="deco-img deco-turtle" width="298" height="408" loading="lazy">
+								</span>
+							</div>
+
+							<div class="table-wrap">
+								<aside class="bubble-card bubble-table" aria-label="Výherní tabulka">
+									<h3 class="table-title">Výherní tabulka</h3>
+									<table class="prize-table">
+										<thead>
+											<tr>
+												<th>Uhodněte</th>
+												<th>Vyhrajte</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr>
+												<td>7 z 30</td>
+												<td>20&nbsp;000 x vklad</td>
+											</tr>
+											<tr>
+												<td>6 z 30</td>
+												<td>500 x vklad</td>
+											</tr>
+											<tr>
+												<td>5 z 30</td>
+												<td>15 x vklad</td>
+											</tr>
+											<tr>
+												<td>4 z 30</td>
+												<td>3 x vklad</td>
+											</tr>
+											<tr>
+												<td>3 z 30</td>
+												<td>1,5&nbsp;x vklad</td>
+											</tr>
+											<tr>
+												<td>2 z 30</td>
+												<td>0,5&nbsp;x vklad</td>
+											</tr>
+											<tr>
+												<td>1 z 30</td>
+												<td>0 x vklad</td>
+											</tr>
+											<tr>
+												<td>0 z 30</td>
+												<td>1 x vklad</td>
+											</tr>
+										</tbody>
+									</table>
+								</aside>
+
+								<img src="./img/hviezdicky.webp" alt="" aria-hidden="true" class="deco-img deco-stars" width="1000" height="1000" loading="lazy">
+							</div>
 						</div>
-
-						<img src="./img/hviezdicky.webp" alt="" aria-hidden="true" class="deco-img deco-stars" width="1000" height="1000" loading="lazy">
 					</div>
 
-					<!-- Želva + Bublina 2 -->
+					<!-- Bublina 2 -->
 					<div class="steps-row row-2">
-						<span class="turtle-flip">
-							<img src="./img/zelena-zelva.webp" alt="" aria-hidden="true" class="deco-img deco-turtle" width="298" height="408" loading="lazy">
-						</span>
-
 						<div class="bubble-col-right">
-							<article class="bubble-card bubble-2">
+							<article class="bubble-card bubble-2 bubble-anchor">
 								<span class="bubble-num">2.</span>
 								<h2 class="bubble-title" data-text-pobocka="Sudé/liché" data-text-online="Teambuilding">Sudé/liché</h2>
 								<p class="bubble-text">
@@ -193,21 +199,23 @@
 
 					<!-- Bublina 3 -->
 					<div class="steps-row row-3">
-						<article class="bubble-card bubble-3">
-							<span class="bubble-num">3.</span>
-							<h2 class="bubble-title" data-text-pobocka="Barva" data-text-online="Vyhoďte flákače">Barva</h2>
-							<p class="bubble-text">
-								Vybarvěte si výhru tou správnou barvou. Červenou, zelenou nebo žlutou, podaří se&nbsp;vám vybrat tu pravou?
-							</p>
-							<p class="bubble-highlight">Vklad na barvu vám v případě výhry <br> vynásobíme 2&nbsp;x.</p>
-							<a href="#hra-3" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
-						</article>
+						<div class="circle-wrap">
+							<article class="bubble-card bubble-3">
+								<span class="bubble-num">3.</span>
+								<h2 class="bubble-title" data-text-pobocka="Barva" data-text-online="Vyhoďte flákače">Barva</h2>
+								<p class="bubble-text">
+									Vybarvěte si výhru tou správnou barvou. Červenou, zelenou nebo žlutou, podaří se&nbsp;vám vybrat tu pravou?
+								</p>
+								<p class="bubble-highlight">Vklad na barvu vám v případě výhry <br> vynásobíme 2&nbsp;x.</p>
+								<a href="#hra-3" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
+							</article>
+
+							<img src="./img/zelena-ryba.webp" alt="" aria-hidden="true" class="deco-img deco-fish" width="183" height="238" loading="lazy">
+						</div>
 					</div>
 
-					<!-- Ryba + Bublina 4 -->
+					<!-- Bublina 4 -->
 					<div class="steps-row row-4">
-						<img src="./img/zelena-ryba.webp" alt="" aria-hidden="true" class="deco-img deco-fish" width="183" height="238" loading="lazy">
-
 						<article class="bubble-card bubble-4">
 							<span class="bubble-num">4.</span>
 							<h2 class="bubble-title" data-text-pobocka="1 ze 4" data-text-online="Zaměstnanec měsíce">1 ze 4</h2>
