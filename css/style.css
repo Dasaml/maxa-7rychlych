@@ -269,7 +269,6 @@ body.maxa-7rychlych {
 	padding: 50px 0 36px;
 	overflow: visible;
 }
-
 .maxa-7rychlych .hero-header {
 	display: flex;
 	flex-direction: column;
@@ -361,17 +360,6 @@ body.maxa-7rychlych {
 	line-height: 1.5;
 	color: rgba(255, 255, 255, 0.94);
 }
-
-.maxa-7rychlych .hero-octopus {
-	display: block;
-	width: 150px;
-	max-width: 75%;
-	height: auto;
-	margin: 18px auto -54px;
-	position: relative;
-	z-index: 56;
-	pointer-events: none;
-}
 .maxa-7rychlych .sea-backdrop {
 	position: relative;
 	background-color: #6000BF;
@@ -408,7 +396,7 @@ body.maxa-7rychlych {
 .maxa-7rychlych .steps-section {
 	position: relative;
 	color: #362578;
-	padding: 36px 0 48px;
+	padding: 0 0 48px;
 	overflow: hidden;
 }
 
@@ -433,12 +421,12 @@ body.maxa-7rychlych {
 	flex-direction: column;
 	align-items: center;
 	gap: 10px;
-	width: 100%;
+	width: auto;
 }
 .maxa-7rychlych .bubble-card {
 	position: relative;
 	z-index: 1;
-	width: 100%;
+	width: auto;
 	max-width: 360px;
 	padding: 10px;
 	border-radius: 36px;
@@ -571,12 +559,66 @@ body.maxa-7rychlych {
 	transform: translateY(2px);
 	box-shadow: 0 2px 0px rgba(0, 0, 0, 0.3);
 }
+
 .maxa-7rychlych .deco-img {
 	display: none;
-	max-width: 140px;
+	max-width: none;
 	height: auto;
 	pointer-events: none;
 }
+
+.maxa-7rychlych .bubble-anchor {
+	position: relative;
+}
+
+.maxa-7rychlych .circle-wrap {
+	position: relative;
+}
+
+.maxa-7rychlych .bubble-pair .table-wrap {
+	position: relative;
+	display: inline-block;
+	width: 100%;
+}
+
+.maxa-7rychlych .table-wrap .deco-stars {
+	position: absolute;
+	top: 10%;
+	right: -80%;
+	width: 65%;
+	max-width: none;
+	height: auto;
+	margin: 0;
+}
+
+.maxa-7rychlych .circle-wrap .turtle-flip {
+	position: absolute;
+	bottom: -33%;
+	right: -10%;
+	width: 32%;
+	z-index: 2;
+}
+
+.maxa-7rychlych .circle-wrap .deco-turtle {
+	width: 100%;
+	height: auto;
+	max-width: none;
+	margin: 0;
+}
+
+.maxa-7rychlych .steps-row.row-3 .deco-fish {
+	position: absolute;
+	bottom: -40%;
+	right: 12%;
+	width: 24%;
+	height: auto;
+	max-width: none;
+	margin: 0;
+	transform-origin: 70% 85%;
+	animation: fishSway 4.2s ease-in-out infinite;
+	will-change: transform;
+}
+
 .maxa-7rychlych .treasure-section .only-online {
 	display: none;
 }
@@ -865,7 +907,7 @@ body.maxa-7rychlych {
 
 @media (min-width: 600px) {
 	.maxa-7rychlych aside.bubble-card.bubble-table {
-		margin: -45px 0 0;
+		margin: -80px 0 0;
 	}
 	.maxa-7rychlych .bubble-card {
 		display: flex;
@@ -878,7 +920,7 @@ body.maxa-7rychlych {
 		padding: 32px 34px;
 		border-radius: 50%;
 	}
-  .maxa-7rychlych .bubble-card::before {
+	.maxa-7rychlych .bubble-card::before {
 		content: "";
 		position: absolute;
 		inset: 0;
@@ -891,24 +933,6 @@ body.maxa-7rychlych {
 	}
 	.maxa-7rychlych .btn-yellow {
 		margin: -20px 0 0;
-	}
-	.maxa-7rychlych .steps-row {
-		flex-direction: row;
-	}
-	.maxa-7rychlych .deco-img {
-		display: block;
-	}
-	.maxa-7rychlych .deco-turtle {
-		isplay: inline-block;
-	scale: -1 1;
-	transform-origin: 50% 60%;
-	animation: turtleBob 4.6s ease-in-out infinite;
-	will-change: transform;
-	}
-	.maxa-7rychlych .deco-fish {
-		transform-origin: 70% 85%;
-		animation: fishSway 4.2s ease-in-out infinite;
-		will-change: transform;
 	}
 }
 
@@ -940,29 +964,31 @@ body.maxa-7rychlych {
 		font-size: 1rem;
 	}
 	.maxa-7rychlych .hero-7rychlych {
-		padding: 44px 0 52px;
+		padding: 44px 0 20px;
 	}
 
-	.maxa-7rychlych .hero-header,
-	.maxa-7rychlych .hero-copy {
-		padding-right: 190px;
+	.maxa-7rychlych .hero-main.maxa-7rychlych .hero-main {
+		position: relative;
+		z-index: 2;
+		max-width: 68%;
 	}
 
 	.maxa-7rychlych .hero-header {
-		flex-direction: row;
-		justify-content: center;
-		gap: 28px;
+		display: grid;
+		grid-template-columns: 1fr auto 1fr;
+		align-items: center;
+		gap: clamp(16px, 2vw, 32px);
 	}
 
 	.maxa-7rychlych .hero-switcher {
-		flex-direction: column;
-		width: 200px;
-		flex-shrink: 0;
-		gap: 10px;
+		justify-self: start;
 	}
 
 	.maxa-7rychlych .hero-logo {
-		width: 400px;
+		flex: 0 1 auto;
+		max-width: 400px;
+		width: 100%;
+		height: auto;
 	}
 
 	.maxa-7rychlych .hero-title {
@@ -977,9 +1003,30 @@ body.maxa-7rychlych {
 		position: absolute;
 		top: -10px;
 		right: 0;
-		width: 315px;
+		width: clamp(260px, 32vw, 900px);
+		height: auto;
 		max-width: none;
 		margin: 0;
+		pointer-events: none;
+		z-index: 56;
+	}
+	.maxa-7rychlych .deco-img {
+		display: block;
+	}
+	.maxa-7rychlych .steps-row {
+		flex-direction: row;
+	}
+	.maxa-7rychlych .deco-turtle {
+		display: inline-block;
+	scale: -1 1;
+	transform-origin: 50% 60%;
+	animation: turtleBob 4.6s ease-in-out infinite;
+	will-change: transform;
+	}
+	.maxa-7rychlych .deco-fish {
+		transform-origin: 70% 85%;
+		animation: fishSway 4.2s ease-in-out infinite;
+		will-change: transform;
 	}
 	.maxa-7rychlych .steps-section {
 		padding: 40px 0 50px;
@@ -1039,12 +1086,6 @@ body.maxa-7rychlych {
 		width: auto;
 		margin-left: 36px;
 	}
-
-	.maxa-7rychlych .deco-stars {
-		max-width: 200px;
-		margin-top: 25px;
-		margin-right: 170px;
-	}
 	.maxa-7rychlych .row-2 {
 		flex-direction: row;
 		align-items: flex-start;
@@ -1054,9 +1095,6 @@ body.maxa-7rychlych {
 	}
 
 	.maxa-7rychlych .deco-turtle {
-		max-width: 150px;
-		margin-right: 0;
-		margin-top: -10px;
 		scale: 1 1;
 	}
 
@@ -1076,12 +1114,6 @@ body.maxa-7rychlych {
 		justify-content: flex-end;
 		margin-top: -110px;
 		padding-right: 0;
-	}
-
-	.maxa-7rychlych .deco-fish {
-		max-width: 120px;
-		margin-right: 30px;
-		margin-bottom: 155px;
 	}
 
 	.maxa-7rychlych .treasure-section {
@@ -1172,14 +1204,6 @@ body.maxa-7rychlych {
 	.maxa-7rychlych .container {
 		max-width: 1070px;
 	}
-	.maxa-7rychlych .hero-octopus {
-		position: absolute;
-		top: -15px;
-		right: 0;
-		width: 450px;
-		max-width: none;
-		margin: 0;
-	}
 	.maxa-7rychlych .row-2 {
 		flex-direction: row;
 		align-items: flex-start;
@@ -1195,11 +1219,6 @@ body.maxa-7rychlych {
 		margin-top: -110px;
 		padding-right: 100px;
 	}
-	.maxa-7rychlych .deco-fish {
-		max-width: 120px;
-		margin-right: 150px;
-		margin-bottom: 155px;
-	}
 	.maxa-7rychlych .sea-backdrop {
 		position: relative;
 		background-color: #6000BF;
@@ -1210,54 +1229,16 @@ body.maxa-7rychlych {
 		overflow-x: clip;
 	}
 }
-
-@media(min-width: 1400px) {
-	.maxa-7rychlych .container {
-		max-width: 1200px;
-	}
-	.maxa-7rychlych .deco-turtle {
-		max-width: 155px;
-		margin-right: 135px;
-		margin-top: 20px;
-	}
-}
-@media(min-width: 1600px) {
-	.maxa-7rychlych .container {
-		max-width: 1100px;
-	}
-	.maxa-7rychlych .hero-octopus {
-		top: -20px;
-		right: 0;
-		width: 625px;
-	}
-	.maxa-7rychlych .deco-turtle {
-		margin-right: 40px;
-	}
-}
 @media (min-width: 1920px) {
-	.maxa-7rychlych .hero-octopus {
-		right: 0;
-		width: 730px;
-	}
-	.maxa-7rychlych .deco-turtle {
-		margin-right: 115px;
-	}
 	.maxa-7rychlych .row-2,
 	.maxa-7rychlych .row-4 {
 				padding-right: 10px;
 		}
 }
 
-@media (min-width: 2250px) {
-	.maxa-7rychlych .hero-octopus {
-		right: 0;
-		width: 900px;
-	}
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .maxa-7rychlych .deco-fish,
-  .maxa-7rychlych .deco-turtle {
-    animation: none;
-  }
+	.maxa-7rychlych .deco-fish,
+	.maxa-7rychlych .deco-turtle {
+		animation: none;
+	}
 }
