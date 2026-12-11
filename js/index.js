@@ -19,13 +19,15 @@ if (hamburger && menu) {
     });
 }
 
-
 // --- PŘEPÍNÁNÍ REŽIMU POBOČKA / ONLINE A TEXTŮ ---
 document.addEventListener("DOMContentLoaded", () => {
     const root = document.querySelector(".maxa-7rychlych");
     if (!root) return;
-
-    const modeButtons = root.querySelectorAll("[data-mode-btn]");
+    
+    const modeTriggers = [
+        ...root.querySelectorAll("[data-mode-btn]"),
+        ...document.querySelectorAll(".maxa-nav-link[data-mode-btn]"),
+    ];
     const textElements = root.querySelectorAll("[data-text-pobocka][data-text-online]");
 
     function setGameMode(mode) {
@@ -34,10 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
         root.classList.toggle("mode-online", isOnline);
         root.dataset.mode = isOnline ? "online" : "pobocka";
 
-        modeButtons.forEach((btn) => {
-            const isActive = btn.dataset.modeBtn === mode;
-            btn.classList.toggle("is-active", isActive);
-            btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        modeTriggers.forEach((trigger) => {
+            const isActive = trigger.dataset.modeBtn === mode;
+            trigger.classList.toggle("is-active", isActive);
+            if (trigger.hasAttribute("aria-pressed")) {
+                trigger.setAttribute("aria-pressed", isActive ? "true" : "false");
+            }
         });
 
         textElements.forEach((el) => {
@@ -45,13 +49,19 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    modeButtons.forEach((btn) => {
-        btn.addEventListener("click", () => {
-            setGameMode(btn.dataset.modeBtn);
+    modeTriggers.forEach((trigger) => {
+        trigger.addEventListener("click", (e) => {
+            const mode = trigger.dataset.modeBtn;
+            if (!mode) return;
+
+            if (trigger.tagName === "A") {
+                e.preventDefault();
+            }
+
+            setGameMode(mode);
         });
     });
 
-    // Výchozí stav podle aktuální třídy nebo data-mode
     const initialMode = root.classList.contains("mode-online") || root.dataset.mode === "online"
         ? "online"
         : "pobocka";
