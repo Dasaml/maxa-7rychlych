@@ -782,12 +782,10 @@ body.maxa-7rychlych {
 	width: auto;
 	height: 30px;
 }
-/* Výchozí skrytí obou variant, aby se nepletly se layoutem gridu */
 .maxa-7rychlych .videos-section .videos-grid.only-pobocka,
 .maxa-7rychlych .videos-section .videos-grid.only-online {
 	display: none;
 }
-/* Zobrazení aktivní varianty jako flex (stejně jako původní .videos-grid) */
 .maxa-7rychlych:not(.mode-online) .videos-section .videos-grid.only-pobocka,
 .maxa-7rychlych.mode-online .videos-section .videos-grid.only-online {
 	display: flex;
@@ -797,7 +795,7 @@ body.maxa-7rychlych {
 .maxa-7rychlych .videos-section {
 	position: relative;
 	background-color: #6000BF;
-	padding: 28px 0 48px;
+	padding: 40px 0 30px;
 }
 
 .maxa-7rychlych .videos-grid {
