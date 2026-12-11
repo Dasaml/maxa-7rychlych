@@ -48,16 +48,16 @@
 				<nav class="maxa-nav-wrap" aria-label="Hlavní navigace">
 					<ul class="maxa-nav-list">
 						<li class="maxa-nav-item">
-							<a href="https://www.maxa.cz/kde-hrat" class="maxa-nav-link is-active" target="_blank" rel="noopener">Na pobočce</a>
+							<a href="#pobocka" class="maxa-nav-link is-active" data-mode-btn="pobocka">Na pobočce</a>
 						</li>
 						<li class="maxa-nav-item">
-							<a href="#" class="maxa-nav-link" target="_blank" rel="noopener">Online</a>
+							<a href="#online" class="maxa-nav-link" data-mode-btn="online">Online</a>
 						</li>
 						<li class="maxa-nav-item">
-							<a href="#" class="maxa-nav-link nav-only-pobocka" target="_blank" rel="noopener">Los</a>
+							<a href="https://losy.maxa.cz/los/more-pokladu/" class="maxa-nav-link nav-only-pobocka" target="_blank" rel="noopener">Los</a>
 						</li>
 						<li class="maxa-nav-item">
-							<a href="https://www.maxa.cz/losy/online" class="maxa-nav-link nav-only-online" target="_blank" rel="noopener">Online los</a>
+							<a href="https://www.maxa.cz/losy/31/pro-zabavu" class="maxa-nav-link nav-only-online" target="_blank" rel="noopener">Online los</a>
 						</li>
 						<li class="maxa-nav-item">
 							<a href="https://www.maxa.cz/registrace" class="maxa-nav-link" target="_blank" rel="noopener">Registrace</a>
@@ -94,10 +94,10 @@
 							<h1 class="hero-title only-online">Každých 30&nbsp;vteřin o&nbsp;10&nbsp;MEGA</h1>
 
 							<p class="hero-desc only-pobocka">
-								7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 5&nbsp;minut. Pro nově registrované na&nbsp;pobočkách je možné využít i&nbsp;zjednodušené registrace, kde získáte obratový bonus 50&nbsp;Kč a&nbsp;za&nbsp;email dostanete dalších 50&nbsp;Kč na&nbsp;sázky zdarma.
+								7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a&nbsp;ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 5&nbsp;minut. Pro nově registrované na&nbsp;pobočkách je možné využít i&nbsp;zjednodušené registrace, kde získáte obratový bonus 50&nbsp;Kč a&nbsp;za&nbsp;email dostanete dalších 50&nbsp;Kč na&nbsp;sázky zdarma.
 							</p>
 							<p class="hero-desc only-online">
-								7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 30&nbsp;vteřin. Pořádně to rozvlníte s&nbsp;bonusem 350&nbsp;Kč pro&nbsp;nové hráče.
+								7&nbsp;Rychlých je nová rychlá loterie od&nbsp;Maxy. V&nbsp;jednom bleskovém chmátnutí chobotnice slosujeme rovnou 4&nbsp;hry najednou a&nbsp;ty Vám mohou přinést pořádný podmořský balík. Losujeme totiž každých 30&nbsp;vteřin. Pořádně to&nbsp;rozvlníte s&nbsp;bonusem 350&nbsp;Kč pro&nbsp;nové hráče.
 							</p>
 						</div>
 					</div>
@@ -117,7 +117,7 @@
 									<span class="bubble-num">1.</span>
 									<h2 class="bubble-title" data-text-pobocka="Čísla" data-text-online="Poskládejte tým">Čísla</h2>
 									<p class="bubble-text">
-										V základní hře vybíráte 7&nbsp;čísel ze&nbsp;30. Výše výhry závisí na zvoleném vkladu, který se&nbsp;násobí podle výherní tabulky. Ke&nbsp;hře je nutné vybrat 7&nbsp;čísel a&nbsp;podle toho kolik jich trefíte,
+										V&nbsp;základní hře vybíráte 7&nbsp;čísel ze&nbsp;30. Výše výhry závisí na&nbsp;zvoleném vkladu, který se&nbsp;násobí podle výherní tabulky. Ke&nbsp;hře je nutné vybrat 7&nbsp;čísel a&nbsp;podle toho kolik jich trefíte,
 									</p>
 									<p class="bubble-highlight">tolikrát vám Váš vklad vrátíme.</p>
 									<a href="#hra-1" class="btn-yellow bubble-cta only-online" target="_blank" rel="noopener">Hrát</a>
@@ -187,7 +187,7 @@
 								<span class="bubble-num">2.</span>
 								<h2 class="bubble-title" data-text-pobocka="Sudé/liché" data-text-online="Teambuilding">Sudé/liché</h2>
 								<p class="bubble-text">
-									Máte raději sudé nebo liché číslo? To je oč tu běží. Stačí prostě jen vybrat, jedno nebo druhé, mušli nebo rybu, prostě sudé nebo liché, kolik vložíte je na vás.
+									Máte raději sudé nebo&nbsp;liché číslo? To je oč&nbsp;tu běží. Stačí prostě jen vybrat, jedno nebo druhé, mušli nebo rybu, prostě sudé nebo liché, kolik vložíte je na vás.
 								</p>
 								<p class="bubble-highlight">S jistotou vám <br>vklad 1,5&nbsp;x vynásobíme.</p>
 								<a href="#hra-2" class="btn-yellow bubble-cta only-online">Hrát</a>
@@ -290,11 +290,12 @@
 		<!-- SEKCE: VIDEA -->
 		<div class="videos-section">
 			<div class="videos-inner container">
-				<div class="videos-grid">
+				<!-- Videa Na pobočce -->
+				<div class="videos-grid only-pobocka">
 					<div class="video-box">
 						<iframe
-							src="https://www.youtube.com/embed/VIDEO_ID_1"
-							title="Video 1 – 7 rychlých"
+							src="https://youtu.be/PYrSIDKS6k0?si=zOCcCtAVb8R6h2GW"
+							title="Video 1 – 7 rychlých (Na pobočce)"
 							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
 							allowfullscreen
 							loading="lazy">
@@ -303,8 +304,31 @@
 
 					<div class="video-box">
 						<iframe
-							src="https://www.youtube.com/embed/VIDEO_ID_2"
-							title="Video 2 – 7 rychlých"
+							src="https://youtu.be/PYrSIDKS6k0?si=zOCcCtAVb8R6h2GW"
+							title="Video 2 – 7 rychlých (Na pobočce)"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+							allowfullscreen
+							loading="lazy">
+						</iframe>
+					</div>
+				</div>
+
+				<!-- Videa Online -->
+				<div class="videos-grid only-online">
+					<div class="video-box">
+						<iframe
+							src="https://youtu.be/8qZMj6wbJpU?si=pm-INRXtbKyKCkel"
+							title="Video 1 – 7 rychlých (Online)"
+							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+							allowfullscreen
+							loading="lazy">
+						</iframe>
+					</div>
+
+					<div class="video-box">
+						<iframe
+							src="https://youtu.be/8qZMj6wbJpU?si=pm-INRXtbKyKCkel"
+							title="Video 2 – 7 rychlých (Online)"
 							allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
 							allowfullscreen
 							loading="lazy">
